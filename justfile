@@ -80,6 +80,12 @@ install: sign
     fi
 
     mkdir -p "$install_dir" "{{launch_agents_dir}}" "{{logs_dir}}"
+    config_file="{{home_dir}}/.config/windman/config.toml"
+    if [[ ! -f "$config_file" ]]; then
+        mkdir -p "${config_file%/*}"
+        cp "{{repo_dir}}/config.example.toml" "$config_file"
+        echo "Seeded example config at $config_file"
+    fi
     rm -rf "$app"
     cp -R "{{dev_app}}" "$app"
     touch "{{stdout_log}}" "{{stderr_log}}"

@@ -1,0 +1,189 @@
+# windman configuration — copy to ~/.config/windman/config.toml
+#
+# Sections present in the file override the built-in defaults: [[bindings]]
+# replaces all bindings and any [apps."…"] table replaces the whole app map.
+# Restart windman (`just restart`) after editing.
+#
+# Actions: focus_app (needs bundle_id), move_left/right/up/down,
+# snap_left/right/top/bottom, toggle_maximize, center_window,
+# apply_default_geometry.
+# Combos: modifiers ctrl/alt/cmd/shift joined with "+" to a key (letter,
+# digit, punctuation, arrow, F1-F12, space, tab, return, escape, delete).
+
+[[bindings]]
+combo = "alt+j"
+action = "focus_app"
+bundle_id = "com.superlogical.rex"
+
+[[bindings]]
+combo = "alt+k"
+action = "focus_app"
+bundle_id = "com.brave.Browser"
+
+[[bindings]]
+combo = "alt+l"
+action = "focus_app"
+bundle_id = "dev.zed.Zed"
+
+[[bindings]]
+combo = "alt+;"
+action = "focus_app"
+bundle_id = "com.apple.MobileSMS"
+
+[[bindings]]
+combo = "alt+u"
+action = "focus_app"
+bundle_id = "ch.protonmail.desktop"
+
+[[bindings]]
+combo = "alt+i"
+action = "focus_app"
+bundle_id = "com.apple.iCal"
+
+[[bindings]]
+combo = "ctrl+alt+cmd+Left"
+action = "move_left"
+
+[[bindings]]
+combo = "ctrl+alt+cmd+Right"
+action = "move_right"
+
+[[bindings]]
+combo = "ctrl+alt+cmd+Up"
+action = "move_up"
+
+[[bindings]]
+combo = "ctrl+alt+cmd+Down"
+action = "move_down"
+
+[[bindings]]
+combo = "ctrl+alt+Left"
+action = "snap_left"
+
+[[bindings]]
+combo = "ctrl+alt+Right"
+action = "snap_right"
+
+[[bindings]]
+combo = "ctrl+alt+Up"
+action = "snap_top"
+
+[[bindings]]
+combo = "ctrl+alt+Down"
+action = "snap_bottom"
+
+[[bindings]]
+combo = "alt+m"
+action = "toggle_maximize"
+
+[[bindings]]
+combo = "alt+c"
+action = "center_window"
+
+[[bindings]]
+combo = "alt+s"
+action = "apply_default_geometry"
+
+[move]
+step_x = 50
+step_y = 35
+
+[snap]
+margin_x = 5
+margin_y = 5
+
+[default_geometry]
+top_margin = 12
+vertical_shift = -5
+
+[apps."app.zen-browser.zen"]
+width = 2100
+height = 1325
+
+[apps."ch.protonmail.desktop"]
+width = 1800
+height = 1200
+
+[apps."com.apple.iCal"]
+width = 1800
+height = 1200
+
+[apps."com.apple.MobileSMS"]
+width = 1392
+height = 1080
+
+[apps."com.brave.Browser"]
+width = 2100
+height = 1325
+offset_x = 0
+offset_y = 0
+
+[apps."com.google.Chrome"]
+width = 2100
+height = 1325
+offset_x = 0
+offset_y = 0
+
+[apps."com.mitchellh.ghostty"]
+width = 1600
+height = 1200
+
+[apps."com.neovide.neovide"]
+width = 1600
+height = 1200
+
+[apps."com.qobuz.desktop"]
+width = 2100
+height = 1325
+
+[apps."com.superlogical.rex"]
+width = 1480
+height = 980
+
+[apps."com.vscodium"]
+width = 1600
+height = 1200
+
+[apps."dev.zed.Zed"]
+width = 1600
+height = 1200
+
+[apps."net.imput.helium"]
+width = 2100
+height = 1325
+offset_x = 0
+offset_y = 0
+
+[apps."org.alacritty"]
+width = 1600
+height = 1200
+
+[apps."org.mozilla.librewolf"]
+width = 2100
+height = 1325
+offset_x = 0
+offset_y = 0
+
+[apps."us.zoom.xos"]
+width = 2100
+height = 1325
+
+[apps."com.brave.Browser.app.jnpecgipniidlgicjocehkhajgdnjekh"]
+width = 1800
+height = 1200
+
+[apps."com.brave.Browser.app.ojibjkjikcpjonjjngfkegflhmffeemk"]
+width = 1800
+height = 1200
+
+[apps."com.google.Chrome.app.fmgjjmmmlfnkbppncabfkddbjimcfncm"]
+width = 1800
+height = 1200
+
+[apps."com.google.Chrome.app.kjbdgfilnfhdoflbpgamdcdgpehopbep"]
+width = 1800
+height = 1200
+
+[apps."com.google.Chrome.app.pommaclcbfghclhalboakcipcmmndhcj"]
+width = 1392
+height = 1080
